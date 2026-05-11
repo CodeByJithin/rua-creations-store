@@ -1,6 +1,6 @@
 {
   "name": "Rua Creations",
-  "short_name": "Rua Creation",
+  "short_name": "Rua Creations",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#ffffff",
